@@ -119,7 +119,7 @@ Median filtering ignores extreme pixel values (0 or 1) — it removes isolated o
 ## 📷 Screenshots to Include
 
 1. **Figure 1:** Original | Gaussian | Salt & Pepper
-   (Figure1)[Figures/Noise.png]
+   [Figure1](Figures/Noises.png)
 3. **Figure 2:** Filters Comparison (Avg vs Median)
-   (Figure2)[Figures/Figure2.png]
+   [Figure2](Figures/Filtros_comparados.png)
    
